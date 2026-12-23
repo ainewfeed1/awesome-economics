@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [UN Data](https://data.un.org/) – Global economic and social indicators.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API with macroeconomic series from FRED, ECB, IMF, World Bank, Eurostat, OECD and BIS.
 - [Quotelinks Credit Market Data](https://www.quotelinks.com/api/credit-market-data/) – Free JSON API for the NY Fed corporate bond distress index, Treasury HQM corporate yield curve and CFTC credit default swap data.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) – Free live crypto news wire ranked by market impact with search, topic pages, RSS, a daily AI digest, trading Signals, and a keyless MCP server ([docs](https://www.mooncatcherwire.com/agents/)).
 
 ## Computational Economics
 
